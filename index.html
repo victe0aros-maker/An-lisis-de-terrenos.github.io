@@ -154,7 +154,7 @@
           <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80">
             <p class="text-xs font-extrabold uppercase tracking-wider text-rose-700">4. Metraje vs. Valor Total</p>
             <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">
-              A mayor metraje ($x$), el valor total ($y$) crece linealmente, pero suelen aparecer lotes extensos atípicos que modifican la pendiente $\theta_1$ y el error cuadrático.
+              A mayor metraje (<em>x</em>), el valor total (<em>y</em>) crece linealmente, pero suelen aparecer lotes extensos atípicos que modifican la pendiente θ<sub>1</sub> y el error cuadrático.
             </p>
           </div>
         </div>
@@ -209,7 +209,7 @@
                 Modelo Matemático Valor vs. Metraje y Costo 3D
               </h4>
               <p class="text-xs sm:text-sm text-slate-600 mt-2 leading-relaxed">
-                Regresión lineal $y_c = \theta_0 + \theta_1 x$, curvas de función de costo $J(\theta_0)$ y $J(\theta_1)$, superficie 3D $J(\theta_0, \theta_1)$, Covarianza, $r$ de Pearson, $R^2$ y barra deslizante de Error Máximo.
+                Regresión lineal <strong>y<sub>c</sub> = θ<sub>0</sub> + θ<sub>1</sub>x</strong>, curvas de función de costo <strong>J(θ<sub>0</sub>)</strong> y <strong>J(θ<sub>1</sub>)</strong>, superficie 3D <strong>J(θ<sub>0</sub>, θ<sub>1</sub>)</strong>, Covarianza, <em>r</em> de Pearson, <strong>R<sup>2</sup></strong> y barra deslizante de Error Máximo.
               </p>
             </div>
             <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-indigo-700">
@@ -365,6 +365,26 @@
           >
             <p id="svg-tooltip-title" class="font-bold text-white"></p>
             <p id="svg-tooltip-sub" class="text-[11px] text-slate-300 mt-0.5"></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Conclusión Estética debajo del Mapa de Cuenca -->
+      <div class="px-3 sm:px-4 pb-3 shrink-0">
+        <div class="bg-white rounded-2xl border border-emerald-200/90 p-3 sm:p-3.5 shadow-xs flex items-start gap-3">
+          <div class="w-8 h-8 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0 mt-0.5">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <div class="min-w-0">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="text-xs font-extrabold text-slate-900">Conclusión de Selección: Terreno #140 (San Joaquín)</span>
+              <span class="px-2 py-0.5 rounded-md bg-emerald-50 text-emerald-800 text-[10px] font-bold border border-emerald-200/70">Mejor relación costo-beneficio</span>
+            </div>
+            <p class="text-[11px] sm:text-xs text-slate-600 mt-1 leading-relaxed">
+              Tras filtrar por ubicación, infraestructura y precio, el <strong>Terreno #140</strong> en <strong>San Joaquín</strong> resulta la opción óptima al ser un lote <strong>urbano, plano y con servicios básicos y alcantarillado completos</strong> de <strong>1,800 m² por $52,000 ($28.89/m²)</strong>; esto representa un ahorro sustancial frente al promedio parroquial, en una zona con alta dispersión de precios (<strong>CV = 264.6%</strong> en precio total y <strong>CV = 56.1%</strong> en valor/m²).
+            </p>
           </div>
         </div>
       </div>
@@ -581,10 +601,10 @@
         <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-3 border-b border-slate-100 pb-3">
           <div>
             <h2 class="text-base sm:text-lg font-extrabold text-slate-900">
-              Modelado Matemático: Valor ($y$) vs. Metraje ($x$) y Función de Costo EMC
+              Modelado Matemático: Valor (<em>y</em>) vs. Metraje (<em>x</em>) y Función de Costo EMC
             </h2>
             <p class="text-xs text-slate-500">
-              Ecuación: <span class="font-mono font-bold text-indigo-700">y_c = θ₀ + θ₁·x</span> · Error Medio Cuadrático: <span class="font-mono font-bold text-slate-700">J(θ₀, θ₁) = Σ(y_c - y)² / 2m</span>
+              Ecuación: <span class="font-mono font-bold text-indigo-700">y<sub>c</sub> = θ<sub>0</sub> + θ<sub>1</sub>·x</span> · Error Medio Cuadrático: <span class="font-mono font-bold text-slate-700">J(θ<sub>0</sub>, θ<sub>1</sub>) = Σ(y<sub>c</sub> - y)<sup>2</sup> / 2m</span>
             </p>
           </div>
           <button
@@ -741,6 +761,24 @@
             </div>
           </div>
           <div id="plot-cost-theta1" class="w-full h-[290px]"></div>
+        </div>
+      </div>
+
+      <!-- Conclusión Estética debajo de las 4 Gráficas del Modelo Matemático -->
+      <div class="bg-white rounded-2xl border border-indigo-200/90 p-4 shadow-xs flex items-start gap-3">
+        <div class="w-9 h-9 rounded-xl bg-indigo-100 text-indigo-700 flex items-center justify-center shrink-0 mt-0.5">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
+          </svg>
+        </div>
+        <div>
+          <div class="flex flex-wrap items-center gap-2">
+            <h4 class="text-xs sm:text-sm font-extrabold text-slate-900">Conclusión del Análisis Econométrico (Valor vs. Metraje)</h4>
+            <span class="px-2 py-0.5 rounded-md bg-indigo-50 text-indigo-800 text-[10px] font-bold border border-indigo-200/70">Correlación Lineal Positiva</span>
+          </div>
+          <p class="text-xs text-slate-600 mt-1 leading-relaxed">
+            Según el análisis de regresión lineal sobre los terrenos evaluados (incluyendo el corte de <strong>193 terrenos</strong> al filtrar los valores extremos mediante la barra de error), se determina que existe una <strong>correlación positiva</strong> entre el metraje (<em>x</em>) y el valor total (<em>y</em>), evidenciando que a mayor extensión aumenta el precio del predio. Aunque el dataset global presenta una alta heterogeneidad (<strong>CV = 229.8%</strong> en precio y <strong>CV = 259.6%</strong> en metraje), el ajuste de la barra de error demuestra que la dispersión se debe principalmente a macro-lotes atípicos, mientras que variables como topografía, zona y servicios básicos influyen en menor medida desplazando el intercepto (θ<sub>0</sub>) y la pendiente (θ<sub>1</sub>).
+          </p>
         </div>
       </div>
 
